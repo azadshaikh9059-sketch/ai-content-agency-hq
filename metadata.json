@@ -1,0 +1,6 @@
+{
+  "name": "AI Content Agency HQ",
+  "description": "Mobile-first 4-Department AI Content Agency HQ for Hindi/Hinglish 9:16 Reels, YouTube Shorts, 3D cartoon scripts, SEO, webhooks, and the 90-Day Creator Growth System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
